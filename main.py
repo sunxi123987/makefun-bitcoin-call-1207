@@ -10,10 +10,11 @@ import os
 
 ENTRY = (
     "Bitcoin trades near $47,000 on Dec 7, down from $77,582 at end-October "
-    "after a 23% November. The slide hit $45,500 on Dec 4. Flows, not mood, "
-    "drive it. US spot ETFs lost a record $6.2B in November; Dec 1 added "
-    "$314M, the tenth straight outflow; a $190M inflow on Dec 2 broke the "
-    "streak, then $715.6M left on Dec 3, the most since May 27. Around Dec 4, "
+    "after a 23% November. The slide hit $45,500 on Dec 4. Ten straight "
+    "outflow days totalled ~$4.2B. US spot ETFs lost a record $6.2B in "
+    "November; Dec 1 added $314M, the tenth outflow day; a $190M inflow on "
+    "Dec 2 ended it, then $715.6M left on Dec 3, the most since May 27. "
+    "Around Dec 4, "
     "133,000 BTC moved onto exchanges, the most since the FTX collapse, and "
     "Dec 3 saw a record $4B of realised losses. Against that, supply is "
     "thin: since the April 2024 halving only ~450 BTC a day is mined, and "

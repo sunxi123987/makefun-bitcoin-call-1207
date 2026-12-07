@@ -8,20 +8,20 @@ Christmas Day 2026 price call to `/output/entry.txt`. Deterministic:
 fixed text, no network, no clock, no randomness — two runs are
 byte-identical.
 
-## Entry (795 characters)
+## Entry (798 characters)
 
 Bitcoin trades near $47,000 on Dec 7, down from $77,582 at end-October
-after a 23% November. The slide hit $45,500 on Dec 4. Flows, not mood,
-drive it. US spot ETFs lost a record $6.2B in November; Dec 1 added
-$314M, the tenth straight outflow; a $190M inflow on Dec 2 broke the
-streak, then $715.6M left on Dec 3, the most since May 27. Around Dec 4,
-133,000 BTC moved onto exchanges, the most since the FTX collapse, and
-Dec 3 saw a record $4B of realised losses. Against that, supply is thin:
-since the April 2024 halving only ~450 BTC a day is mined, and funding
-is near zero (+0.0016% per 8h, Dec 7). Call: $52,000 on Dec 25, range
-$46,000-$58,000, confidence 45%. Assumes no $500M+ ETF outflow day and
-no macro shock; a second $700M+ outflow day or a close below $45,000
-proves this wrong.
+after a 23% November. The slide hit $45,500 on Dec 4. Ten straight
+outflow days totalled ~$4.2B. US spot ETFs lost a record $6.2B in
+November; Dec 1 added $314M, the tenth outflow day; a $190M inflow on
+Dec 2 ended it, then $715.6M left on Dec 3, the most since May 27.
+Around Dec 4, 133,000 BTC moved onto exchanges, the most since the FTX
+collapse, and Dec 3 saw a record $4B of realised losses. Against that,
+supply is thin: since the April 2024 halving only ~450 BTC a day is
+mined, and funding is near zero (+0.0016% per 8h, Dec 7). Call: $52,000
+on Dec 25, range $46,000-$58,000, confidence 45%. Assumes no $500M+ ETF
+outflow day and no macro shock; a second $700M+ outflow day or a close
+below $45,000 proves this wrong.
 
 ## Sources (all figures checked 2026-12-07, all original wording)
 
